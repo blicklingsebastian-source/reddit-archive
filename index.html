@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reddit Archive</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div class="brand">◉ Reddit Archive</div><span>Lokales Archiv</span></header>
+<main>
+<section class="hero"><p class="eyebrow">DEIN LOKALES REDDIT-ARCHIV</p><h1>Communities sichern.<br><em>Inhalte wiederfinden.</em></h1>
+<p>Öffentliche, zugängliche Beiträge in einer lokalen Datenbank speichern.</p></section>
+<section class="panel">
+<h2>Subreddit archivieren</h2>
+<div class="controls"><input id="sub" value="r/motorcycles" placeholder="z. B. r/motorcycles"><input id="limit" type="number" min="1" max="1000" value="100"><button id="go">Archivierung starten</button></div>
+<p class="hint">Maximal 1.000 neueste Beiträge pro Durchlauf. API-Zugangsdaten erforderlich. Als nicht jugendfrei markierte Communities werden blockiert.</p>
+<div id="status" role="status"></div>
+</section>
+<section class="panel">
+<div class="section-head"><h2>Archivierte Beiträge</h2><input id="search" placeholder="Archiv durchsuchen…"></div>
+<div id="posts" class="posts"><p class="empty">Noch keine Beiträge geladen.</p></div>
+</section>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
